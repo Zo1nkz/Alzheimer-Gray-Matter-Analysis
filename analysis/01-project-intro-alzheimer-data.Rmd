@@ -3,6 +3,13 @@ title: "Project: Getting to Know the Alzheimer Data"
 author: "Zachary Colinco"
 date: "02/11/26"
 output: html_document
+    github_document:
+        html_preview: false
+      html_document:
+        toc: true
+        toc_float: true
+        code_folding: hide
+        theme: flatly
 ---
 
 
