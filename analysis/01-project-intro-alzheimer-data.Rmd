@@ -78,4 +78,4 @@ glimpse(ad)
 
 
 10. Further questions or comments. 
-    How often are entries updated for participants who return for a diagnosis?
+    How often are entries updated for participants who return for a diagnosis? 
